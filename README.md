@@ -6,7 +6,7 @@ Entry for the Make Fun bounty **"Hamster vs. Croissant: The Wordless Rescue"**
 - **Reward:** $2.02 (5 paid places)
 - **Deadline:** 27 December 2026, 16:03 WIB (09:03 UTC)
 - **Entry fee:** 0
-- **Submission ID:** recorded after submission (see the project STATUS notes)
+- **Submission ID:** `01a2b183-1838-742f-b67b-a19ddf5985a8` (submitted 26 December 2026, stage: scored, blind round 1)
 
 ## What the entry does
 
